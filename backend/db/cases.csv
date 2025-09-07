@@ -1,0 +1,8 @@
+id,caseNumber,title,status,nextHearingDate,judgmentDate,notes,magistrateComments,createdAt,updatedAt,magistrateEmail,accusedEmail,reporterEmail
+1,133,vedevv,Judgment Delivered,2025-07-25,13.3.25,fdve,vr,now,2025-07-23 11:26:08,mag@example.com,accused@example.com,rep@example.com
+2,HREP 120.25,SV TAWANDA,In Progress,2025-07-25,2025-08-08,yadah yadah,,2025-07-22 21:44:19,2025-07-22 21:44:19,,,
+3,HREP 1220.25,SV MUUNA,In Progress,2025-07-24,,,,2025-07-22 21:56:13,2025-07-22 21:56:13,,,
+4,HREP 130.25,SV MUNA,Assigned,2025-07-25,,,,2025-07-22 22:16:35,2025-07-23 00:04:48,magistrate@example.com,auratay09@gmail.com,reporter@example.com
+5,HREP 111.25,sv robert,In Progress,2025-07-26,,hrgeg,,2025-07-23 00:25:20,2025-07-23 00:27:55,magistrate@example.com,auratay09@gmail.com,mutandwa05@gmail.com
+6,3r3,vsv,Judgment Delivered,2025-07-25,2025-08-08,sdvede,,2025-07-23 00:55:15,2025-07-23 00:55:15,magistrate@example.com,accused@example.com,rep@example.com
+7,hrep 1111.25,SV JOY,In Progress,2025-07-16,,TENDAI AKAZOTII JOY ADII WHAT WHAT,,2025-07-23 11:32:43,2025-07-23 11:33:40,mag@example.com,JOY@EXAMPLE.COM,tendai@gmail.com

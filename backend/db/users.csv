@@ -1,0 +1,10 @@
+id,email,password,role,createdAt,name,surname,dob,phone
+1,admin@example.com,$2b$10$3UAvja6I4nShzVMabpEDwethkmH.2orj.o4h72dl47hvmrqC7CxBW,admin,2025-07-21T01:10:37.026Z,,,,
+2,clerk@example.com,$2b$10$slBpq0rp4HN5soCBsg6v6uJPGAX/yMvQ79gIx2EvnZvdzk3isoZtG,clerk,2025-07-22T21:02:57.937Z,,,,
+3,magistrate@example.com,$2b$10$.wr5f.W5ypOkiPHtRuReuuhVVoIm9X4g0Yz4ZPaxfDXWYQmRDVu32,magistrate,2025-07-22T21:41:25.865Z,,,,
+4,rep@example.com,$2b$10$.k9uprEPSVPKCURrWpzbLuz2jEJt1v5PL6uyOsutOdgd2gqIMUcE.,public,2025-07-22T22:34:33.959Z,,,,
+5,auratay09@gmail.com,$2b$10$sOOsv1l3LVAy8giDL7BbB.WP9vM.EOHnjSo2ZntTttgn.wdwF3eFG,public,2025-07-23T00:23:16.213Z,robert,partisson,2025-07-09,077723231319
+6,acc@example.com,$2b$10$ZqQll/YnVvfzEmTbaD37AOeyskiy3EuWq/GEPnGO75sNnNhR2ixZW,public,2025-07-23T01:03:22.476Z,vdv,dvsvs,2000-07-31,08875433234
+7,accused@example.com,$2b$10$B.7oZQXl.Sj2yoQhSkC2R./GBFEmmx7er771iQcAq1mDEpLhcousi,public,2025-07-23T01:05:22.851Z,cd , db,2008-07-31,0923213132
+8,JOY@EMAIL.COM,$2b$10$OdomQu8c/qAKqU0mDutPKO7jTFjb1wW0amV6PL6tAphq.u.yF4pLq,magistrate,2025-07-23T11:28:07.141Z,,,,
+9,tendai@gmail.com,$2b$10$rPpq.kqrgpgHIXymM7pARuqMW0uAPNf9mi4XFccOEN7LFeBXzJpi.,public,2025-07-23T11:31:01.106Z,TENDAI,blah ,2016-08-10,022020020
